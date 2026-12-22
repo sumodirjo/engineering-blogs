@@ -239,4 +239,5 @@ A curated list of engineering blogs of startup and enterprise companies.
 | ------------------------------------------------------ | ---------------------------------------------------------------------------------|
 | [diff.blog](https://diff.blog)                         | Easy way to follow Engineering and Developer blogs                               |
 | [Big Tech Digest](https://bigtechdigest.substack.com/) | Newsletter aggregating the latest engineering blog posts from all tech companies |
+| [Dakora](https://dakora.io/)                           | Mobile app with in-depth posts from company engineering blogs, each with a short summary and a link to the original. |
 
