@@ -76,6 +76,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Datafloq](https://datafloq.com/read/)                                         | Datafloq Blog.                                          |
 | [Dataiku](https://www.dataiku.com/blog/)                                       | Dataiku Blog.                                           |
 | [DCHQ.io](http://dchq.co/blog.html)                                            | DCHQ Blog.                                              |
+| [Depot](https://depot.dev/blog)                                                | Depot Blog.                                             |
 | [Making Dia](https://making.dia.com/)                                          | Dia&Co. Engineering Blog.                               |
 | [Docker Blog](https://blog.docker.com/)                                        | Docker Blog.                                            |
 | [Docker Engineering Blog](https://engineering.docker.com/)                     | Docker Engineering Blog.                                |
