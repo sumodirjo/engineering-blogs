@@ -76,7 +76,8 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Datafloq](https://datafloq.com/read/)                                         | Datafloq Blog.                                          |
 | [Dataiku](https://www.dataiku.com/blog/)                                       | Dataiku Blog.                                           |
 | [DCHQ.io](http://dchq.co/blog.html)                                            | DCHQ Blog.                                              |
-| [LynxFlow Engineering](https://blog.lynxflow.co/en/) | Bilingual AI engineering blog featuring 140 original deep-research benchmarks, LLM systems notes, and open-source developer guides. |
+| [LynxFlow Engineering](https://blog.lynxflow.co/en/)                           | Bilingual AI engineering blog featuring 140 original deep-research benchmarks, LLM systems notes, and open-source developer guides. |
+| [Depot](https://depot.dev/blog)                                                | Depot Blog.                                             |
 | [Making Dia](https://making.dia.com/)                                          | Dia&Co. Engineering Blog.                               |
 | [Docker Blog](https://blog.docker.com/)                                        | Docker Blog.                                            |
 | [Docker Engineering Blog](https://engineering.docker.com/)                     | Docker Engineering Blog.                                |
@@ -84,6 +85,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [DoorDash Engineering Blog](https://doordash.engineering)                      | DoorDash Engineering Blog.                              |
 | [Doximity](https://engineering.doximity.com)                                   | Doximity Engineering Blog.                              |
 | [Dropbox](https://blogs.dropbox.com/tech/)                                     | Dropbox Tech Blog.                                      |
+| [Easinvy](https://easinvy.com/notes)                                           | Easinvy engineering notes from a production billing app. |
 | [ebay](http://www.ebaytechblog.com)                                            | eBay Tech Blog.                                         |
 | [Edilec](https://edilec.com/blog/)                                             | Edilec engineering, AI and cloud operations blog.      |
 | [Elastic](https://www.elastic.co/blog)                                         | Elastic Blog.                                           |
@@ -139,6 +141,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Kaggle](http://blog.kaggle.com/)                                              | Kaggle Blog.                                            |
 | [Khan Academy Engineering Blog](http://engineering.khanacademy.org/)           | Khan Academy Engineering Blog.                          |
 | [Levvel](https://www.levvel.io/blog/)                                          | Levvel Blog.                                            |
+| [Light Cloud](https://blog.light-cloud.com/)                                   | Light Cloud Engineering Blog.                           |
 | [LinkedIn](https://engineering.linkedin.com/blog)                              | LinkedIn Engineering.                                   |
 | [LiveChat](https://developers.livechatinc.com/blog/)                           | LiveChat Developers Blog.                               |
 | [LoginRadius](https://www.loginradius.com/engineering/)                        | LoginRadius Engineering Blog.                           |
@@ -183,9 +186,11 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Riot Games Engineering](https://engineering.riotgames.com/)                   | Riot Games Engineering Blog.                            |
 | [Robinhood](https://robinhood.engineering/)                                    | Robinhood Engineering Blog.                             |
 | [Salesforce](https://engineering.salesforce.com/)                              | Salesforce Engineering Blog.                            |
+| [ScrapingRabbit](https://scrapingrabbit.com/blog)                              | ScrapingRabbit web scraping tutorials and data studies. |
 | [Sensible](https://blog.sensible.io/)                                          | Sensible Blog.                                          |
 | [Shopify](https://engineering.shopify.com)                                     | Shopify Engineering Blog.                               |
 | [Showmax](https://tech.showmax.com)                                            | Showmax Engineering Blog.                               |
+| [SiftingIO](https://sifting.io/blog/category/developer-tutorials) | Market-data API integration and developer tutorials. |
 | [Simulmedia](http://www.simulmedia.com/resources/blog/categories/engineering/) | Simulmedia Engineering.                                 |
 | [Slack](https://slack.engineering/)                                            | Slack Engineering Blog.                                 |
 | [SlideShare](http://engineering.slideshare.net/)                               | SlideShare Engineering Blog.                            |
