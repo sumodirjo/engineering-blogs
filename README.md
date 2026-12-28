@@ -76,6 +76,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Datafloq](https://datafloq.com/read/)                                         | Datafloq Blog.                                          |
 | [Dataiku](https://www.dataiku.com/blog/)                                       | Dataiku Blog.                                           |
 | [DCHQ.io](http://dchq.co/blog.html)                                            | DCHQ Blog.                                              |
+| [LynxFlow Engineering](https://blog.lynxflow.co/en/)                           | Bilingual AI engineering blog featuring 140 original deep-research benchmarks, LLM systems notes, and open-source developer guides. |
 | [Depot](https://depot.dev/blog)                                                | Depot Blog.                                             |
 | [Making Dia](https://making.dia.com/)                                          | Dia&Co. Engineering Blog.                               |
 | [Docker Blog](https://blog.docker.com/)                                        | Docker Blog.                                            |
