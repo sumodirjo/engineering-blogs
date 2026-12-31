@@ -145,6 +145,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Light Cloud](https://blog.light-cloud.com/)                                   | Light Cloud Engineering Blog.                           |
 | [LinkedIn](https://engineering.linkedin.com/blog)                              | LinkedIn Engineering.                                   |
 | [LiveChat](https://developers.livechatinc.com/blog/)                           | LiveChat Developers Blog.                               |
+| [LogBrew](https://logbrew.co/en/learn)                                         | LogBrew Engineering Blog and Error Debugging Guides.    |
 | [LoginRadius](https://www.loginradius.com/engineering/)                        | LoginRadius Engineering Blog.                           |
 | [Lyft](https://eng.lyft.com/)                                                  | Lyft Engineering Blog.                                  |
 | [Machinalis](https://www.machinalis.com/blog/)                                 | Machinalis Blog.                                        |
