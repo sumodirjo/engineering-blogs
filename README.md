@@ -211,6 +211,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Stylight](https://tech.stylight.com/)                                         | Stylight Tech Blog                                      |
 | [Swiggy](https://bytes.swiggy.com/)                                            | Swiggy Engineering                                      |
 | [TellApart](https://www.tellapart.com/engineering-blog/)                       | TellApart Blog.                                         |
+| [The Late Edition](https://lidnight.app/en/intel/)                             | First-party AI coding CLI, model API, rate-limit, and outage engineering briefs updated every 6 hours with RSS and llms.txt. |
 | [ThoughtWorks](https://www.thoughtworks.com/insights)                          | ThoughtWorks Engineering Blog.                          |
 | [Toptal](https://www.toptal.com/blog)                                          | Toptal Blog.                                            |
 | [Tumblr](https://engineering.tumblr.com/)                                      | Tumblr Engineering.                                     |
