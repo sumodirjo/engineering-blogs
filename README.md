@@ -162,6 +162,7 @@ A curated list of engineering blogs of startup and enterprise companies.
 | [Mozilla](https://blog.mozilla.org/)                                           | The Mozilla Blog.                                       |
 | [Myntra](https://medium.com/myntra-engineering)                                | Myntra Engineering Blog.                                |
 | [Netflix](http://techblog.netflix.com/)                                        | Netflix Tech Blog.                                      |
+| [NeuralNomadsAI](https://neuralnomadsai.org/blog/)                             | NeuralNomadsAI Engineering Blog (CodeNomad Rust systems and benchmarks). |
 | [Notion](https://www.notion.so/blog/topic/tech)                                | Notion Tech Blog.                                       |
 | [Oyster](http://tech.oyster.com/)                                              | Insights from Oyster.com's Tech Team.                   |
 | [Pagerduty](https://www.pagerduty.com/blog/)                                   | Pagerduty Blog.                                         |
